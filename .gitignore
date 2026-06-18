@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.ipynb_checkpoints/
+
+# Office temp files
+~$*.xlsx
+~$*.docx
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
